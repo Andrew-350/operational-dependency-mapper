@@ -1,0 +1,12 @@
+issuer,source_format,section,start_locator,end_locator,status,note
+NVIDIA,pdf,Embedded 10-K,physical PDF p.93,physical PDF p.179,reviewed,"The candidate run used physical pp.92–178. Keep that window to reproduce existing offsets. The p.93 cover and p.179 continuation of signatures bound the embedded filing."
+NVIDIA,pdf,Item 1,physical PDF p.96 (filing p.4),physical PDF p.105 before Item 1A (filing p.13),reviewed,"Item 1 evidence is on physical p.101."
+NVIDIA,pdf,Item 1A,physical PDF p.105 (filing p.13),physical PDF p.124 before Item 1B (filing p.32),reviewed,"Customer-concentration evidence is on physical p.115."
+NVIDIA,pdf,Note 12,physical PDF p.164 (filing p.72),physical PDF p.166 (filing p.74),reviewed,"Commitment table is on physical p.165."
+AMD,html,Item 1,paragraph 161,paragraph 340,reviewed,"Boundary opened by ITEM 1. BUSINESS and closed before ITEM 1A."
+AMD,html,Item 1A,paragraph 341,paragraph 588,reviewed,"Boundary opened by ITEM 1A. RISK FACTORS and closed before Item 1B."
+AMD,html,Item 8,paragraph 964,paragraph 3600,reviewed,"Notes 4 7 11 and 12 fall inside Item 8."
+AMD,html,Note 4,paragraph 1821,paragraph 2041,reviewed,Segment reporting includes the customer revenue threshold.
+AMD,html,Note 7,paragraph 2264,paragraph 2269,reviewed,Related-party note contains ATMP JV purchases.
+AMD,html,Note 11,paragraph 2731,paragraph 2737,reviewed,Concentration note contains the receivables denominator.
+AMD,html,Note 12,paragraph 2738,paragraph 2796,reviewed,Commitment table spans separate HTML cells through paragraph 2765.

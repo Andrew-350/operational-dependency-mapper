@@ -1,0 +1,11 @@
+issuer,candidate_id,source_locator,keywords,review_decision,reason
+NVIDIA,pdf-94-1,issuer PDF p.94,purchases,exclude,Table of contents rather than dependency evidence.
+NVIDIA,pdf-96-2,issuer PDF p.96,customers,exclude,End-market discussion and market scale do not identify or quantify a customer relationship.
+NVIDIA,pdf-101-2,issuer PDF p.101,customers | manufacturing | samsung | suppliers,exclude,Competitor list; Samsung appears as a competitor in this window rather than a measured dependency.
+NVIDIA,pdf-101-3,issuer PDF p.101,manufactured,exclude,Intellectual-property geography context rather than a counterparty relationship.
+NVIDIA,pdf-103-1,issuer PDF p.103,manufacturing | purchase | supplier | suppliers,exclude,Corporate-responsibility metrics do not measure a supplier share or commitment in the comparison schema.
+AMD,163,HTML paragraph 163,customers | purchase | receivables,exclude,Forward-looking statement inventory; no observed counterparty relationship.
+AMD,169,HTML paragraph 169,customers,exclude,General company description with no named or quantified dependency.
+AMD,174,HTML paragraph 174,manufacturing | packaged,exclude,Acquisition description rather than an operating supplier relationship.
+AMD,178,HTML paragraph 178,purchase,exclude,Customer product-purchase agreement; scope is manufacturing and customer concentration evidence rather than contracted future GPU deployment.
+AMD,230,HTML paragraph 230,customer | purchase | purchases,exclude,Sales-channel description without a named customer or concentration measure.

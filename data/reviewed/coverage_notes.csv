@@ -1,0 +1,7 @@
+issuer,locator,disposition,reason
+AMD,Note 12 HTML paragraphs 2741–2765,baseline miss recovered,The keyword pass misses the maturity table as a unit because labels and amounts occupy separate HTML cells. The validation pass checks the assembled table with its headers and amount cells.
+NVIDIA,Item 1A PDF p.116 (pdf-116-1),separate disclosure outside fixed rows,An indirect customer was estimated at 10% or more of revenue and purchases include a channel through Customer B. The indirect estimate can overlap direct revenue shares.
+NVIDIA,Note 9 PDF p.161 (pdf-161-1),separate disclosure outside fixed rows,Two direct customers accounted for 17% and 16% of year-end accounts receivable. The staged 13 cover NVIDIA direct revenue and the selected AMD receivables example.
+AMD,Item 1A HTML paragraph 435,supplemental foundry context,Adds node-specific wording to the Item 1 foundry examples. The comparison uses the Item 1 source and does not calculate issuer-wide foundry shares.
+AMD,Item 1A HTML paragraph 439,separate contract context,The GlobalFoundries agreement includes minimum annual capacity and set pricing through 2026. The cited paragraph supplies no dollar allocation from the Note 12 total.
+AMD,Item 1A HTML paragraph 442,supplemental ATMP context,AMD says the two ventures provide the majority of ATMP services. This qualitative volume description supplies no exact percentage or spending share.
